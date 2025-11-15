@@ -1,8 +1,7 @@
-THIS CODE IS NOT MAINTAINED ANYMORE.<br>
-IT IS HERE FOR ARCHIVAL PURPOSES ONLY.
-
-> Moved to: https://xela.dev/invite<br>
-> (private Dashboard code, but same logic)
+> [!warning]
+>This code is not maintained anymore, it is here for archival purposes and reference only.<br><br>
+> Merged into dashboard: https://xela.dev/invite<br>
+> (Private Dashboard code, but same logic)
 
 ## xelA Invite Validator
 This application (website) is used to validate if xelA is allowed to be invited in servers. The main purpose of not allowing anyone to invite xelA is to avoid servers that only add bots for no reasons.
